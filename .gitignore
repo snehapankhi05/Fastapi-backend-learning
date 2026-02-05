@@ -1,0 +1,5 @@
+.venv/
+myenv/
+__pycache__/
+.ipynb_checkpoints/
+model.pkl   # optional (agar model heavy/private hai)
